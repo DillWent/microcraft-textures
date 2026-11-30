@@ -1,0 +1,30 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "microcraft:ui/advent/advent_bossbar.png",
+            "chars": ["\ue000"],
+            "height": 15,
+            "ascent": 10
+        },
+        {
+            "type": "bitmap",
+            "file": "microcraft:ui/advent/calendar_ui.png",
+            "chars": ["\ue001"],
+            "height": 78,
+            "width": 176,
+            "ascent": 31
+        },
+        {
+            "type": "space",
+            "advances": {
+                "\uf000": -8,
+                "\uf001": -1,
+                "\uf002": 1,
+                "\uf003": -148,
+                "\uf004": -72,
+                "\uf005": 10
+            }
+        }
+    ]
+}
