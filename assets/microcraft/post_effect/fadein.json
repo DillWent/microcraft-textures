@@ -16,7 +16,7 @@
     "passes": [
         {
             "vertex_shader": "minecraft:core/screenquad",
-            "fragment_shader": "posttest:post/update_time",
+            "fragment_shader": "microcraft:post/update_time",
             "inputs": [
                 {
                     "sampler_name": "State",
@@ -27,7 +27,7 @@
         },
         {
             "vertex_shader": "minecraft:core/screenquad",
-            "fragment_shader": "posttest:post/simpleblit",
+            "fragment_shader": "microcraft:post/simpleblit",
             "inputs": [
                 {
                     "sampler_name": "In",
@@ -38,7 +38,7 @@
         },
         {
             "vertex_shader": "minecraft:core/screenquad",
-            "fragment_shader": "posttest:post/sobel",
+            "fragment_shader": "microcraft:post/sobel",
             "inputs": [
                 {
                     "sampler_name": "In",
@@ -58,7 +58,7 @@
         },
         {
             "vertex_shader": "minecraft:core/screenquad",
-            "fragment_shader": "posttest:post/fadein",
+            "fragment_shader": "microcraft:post/fadein",
             "inputs": [
                 {
                     "sampler_name": "Timer",
@@ -82,7 +82,7 @@
         },
         {
             "vertex_shader": "minecraft:core/screenquad",
-            "fragment_shader": "posttest:post/simpleblit",
+            "fragment_shader": "microcraft:post/simpleblit",
             "inputs": [
                 {
                     "sampler_name": "In",
