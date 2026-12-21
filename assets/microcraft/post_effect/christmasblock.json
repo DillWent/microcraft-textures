@@ -1,0 +1,17 @@
+{
+    "passes": [
+        {
+            "vertex_shader": "minecraft:core/screenquad",
+            "fragment_shader": "posttest:post/image",
+            "inputs": [
+                {
+                    "sampler_name": "Image",
+                    "location": "posttest:test",
+                    "width": 2560,
+                    "height": 1440
+                }
+            ],
+            "output": "minecraft:main"
+        }
+    ]
+}
