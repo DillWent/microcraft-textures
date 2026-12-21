@@ -1,0 +1,95 @@
+{
+    "targets": {
+        "swap": {},
+        "sobel_buffer": {},
+        "a": {
+            "width": 1,
+            "height": 1,
+            "persistent": true
+        },
+        "b": {
+            "width": 1,
+            "height": 1,
+            "persistent": true
+        }
+    },
+    "passes": [
+        {
+            "vertex_shader": "minecraft:core/screenquad",
+            "fragment_shader": "posttest:post/update_time",
+            "inputs": [
+                {
+                    "sampler_name": "State",
+                    "target": "a"
+                }
+            ],
+            "output": "b"
+        },
+        {
+            "vertex_shader": "minecraft:core/screenquad",
+            "fragment_shader": "posttest:post/simpleblit",
+            "inputs": [
+                {
+                    "sampler_name": "In",
+                    "target": "b"
+                }
+            ],
+            "output": "a"
+        },
+        {
+            "vertex_shader": "minecraft:core/screenquad",
+            "fragment_shader": "posttest:post/sobel",
+            "inputs": [
+                {
+                    "sampler_name": "In",
+                    "target": "minecraft:main"
+                }
+            ],
+            "output": "sobel_buffer",
+            "uniforms": {
+                "SobelConfig": [
+                    {
+                        "name": "SobelThreshold",
+                        "type": "float",
+                        "value": 0.7
+                    }
+                ]
+            }
+        },
+        {
+            "vertex_shader": "minecraft:core/screenquad",
+            "fragment_shader": "posttest:post/fadein",
+            "inputs": [
+                {
+                    "sampler_name": "Timer",
+                    "target": "a"
+                },
+                {
+                    "sampler_name": "In",
+                    "target": "minecraft:main"
+                },
+                {
+                    "sampler_name": "Sobel",
+                    "target": "sobel_buffer"
+                },
+                {
+                    "sampler_name": "Depth",
+                    "target": "minecraft:main",
+                    "use_depth_buffer": true
+                }
+            ],
+            "output": "swap"
+        },
+        {
+            "vertex_shader": "minecraft:core/screenquad",
+            "fragment_shader": "posttest:post/simpleblit",
+            "inputs": [
+                {
+                    "sampler_name": "In",
+                    "target": "swap"
+                }
+            ],
+            "output": "minecraft:main"
+        }
+    ]
+}
