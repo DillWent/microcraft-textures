@@ -18,6 +18,14 @@
     {
       "type": "single",
       "resource": "microcraft:item/train_map"
+    },
+    {
+      "type": "single",
+      "resource": "microcraft:item/tp_available"
+    },
+    {
+      "type": "single",
+      "resource": "microcraft:item/tp_unavailable"
     }
   ]
 }

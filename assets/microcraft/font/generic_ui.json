@@ -1,0 +1,17 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "microcraft:ui/teleport_ui.png",
+            "height": 215,
+            "ascent": 6,
+            "chars": ["\ue000"]
+        },
+        {
+            "type": "space",
+            "advances": {
+                "\uf000": 10
+            }
+        }
+    ]
+}
